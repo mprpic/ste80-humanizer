@@ -2,8 +2,6 @@
 
 > Originally published at [github.com/Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer). That repository is no longer available as of 2026-12-10.
 
-[![skills.sh installs](https://skills.sh/b/Dodaios/ste80-humanizer)](https://skills.sh/Dodaios/ste80-humanizer) [![validate](https://github.com/Dodaios/ste80-humanizer/actions/workflows/validate.yml/badge.svg)](https://github.com/Dodaios/ste80-humanizer/actions/workflows/validate.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
 STE80 Humanizer makes AI-written text read like a careful person wrote it, without changing what it says. It combines two methods:
 
 1. **The humanizer method.** Remove the 26 tells from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), in the catalog of [blader/humanizer](https://github.com/blader/humanizer).
@@ -82,16 +80,16 @@ Once installed, the skill answers to `/ste80-humanizer`. It also starts by itsel
 ### Any agent (skills.sh)
 
 ```bash
-npx skills add Dodaios/ste80-humanizer
+npx skills add mprpic/ste80-humanizer
 ```
 
 Global install for one agent, or for all of them:
 
 ```bash
-npx skills add Dodaios/ste80-humanizer --global --agent claude-code
-npx skills add Dodaios/ste80-humanizer --global --agent codex
-npx skills add Dodaios/ste80-humanizer --global --agent cursor
-npx skills add Dodaios/ste80-humanizer --global --agent '*'
+npx skills add mprpic/ste80-humanizer --global --agent claude-code
+npx skills add mprpic/ste80-humanizer --global --agent codex
+npx skills add mprpic/ste80-humanizer --global --agent cursor
+npx skills add mprpic/ste80-humanizer --global --agent '*'
 ```
 
 Without `--global`, the skill goes into the current project only. The [skills CLI](https://github.com/vercel-labs/skills) from Vercel works with Claude Code, Codex, Cursor, OpenCode and many more agents.
@@ -99,7 +97,7 @@ Without `--global`, the skill goes into the current project only. The [skills CL
 ### Claude Code plugin
 
 ```
-/plugin marketplace add Dodaios/ste80-humanizer
+/plugin marketplace add mprpic/ste80-humanizer
 /plugin install ste80-humanizer@ste80-humanizer
 ```
 
